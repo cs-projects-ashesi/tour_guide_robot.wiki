@@ -1,1 +1,1 @@
-v
+This tutorial assumes you have successfully completed the instructions on the [Getting Started]() page of this wiki.
